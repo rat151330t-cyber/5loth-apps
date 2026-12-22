@@ -19,9 +19,9 @@
 </head>
 <body>
 <main>
-  <p class="meta">開発者: 5LOTH<br>制定日: 2026年12月2日<br>最終改定: 2026年12月6日<br>対象アプリ: 大富豪ロワイヤル（Android、パッケージ名 com.rat151330t.daifugo）</p>
+  <p class="meta">開発者: 5LOTH<br>制定日: 2026年12月2日<br>最終改定: 2026年12月22日<br>対象アプリ: 大富豪ロワイヤル（Android / iOS、パッケージ名・バンドル ID com.rat151330t.daifugo）</p>
   <h1>プライバシーポリシー</h1>
-  <p>5LOTH（以下「当方」）は、Android アプリ「大富豪ロワイヤル」（以下「本アプリ」）で扱う情報について、次のとおり定めます。本アプリはアカウント登録の画面を出さず、メールアドレスや電話番号、位置情報は集めません。</p>
+  <p>5LOTH（以下「当方」）は、アプリ「大富豪ロワイヤル」（Android / iOS）（以下「本アプリ」）で扱う情報について、次のとおり定めます。本アプリはアカウント登録の画面を出さず、メールアドレスや電話番号、位置情報は集めません。</p>
 
   <h2>1. 端末の中だけに保存するもの</h2>
   <p>次の情報は、その端末のアプリ専用領域（セーブデータ）に保存します。当方のサーバーへは、オンライン対戦を使ったとき以外、送りません。</p>
@@ -37,7 +37,7 @@
     <li>最近使ったルームの合言葉</li>
     <li>遊び方を見たかどうか</li>
   </ul>
-  <p>セーブデータはアプリ独自の暗号化をしていません。Android のアプリ専用領域に置きます。</p>
+  <p>セーブデータはアプリ独自の暗号化をしていません。端末のアプリ専用領域に置きます。</p>
 
   <h2>2. オンライン対戦で送るもの（Nakama）</h2>
   <p>オンラインの対戦とランキングを使うとき、本アプリは開発者 5LOTH が接続先として設定した Nakama サーバーと通信します。送るものは次のとおりです。</p>
@@ -49,25 +49,28 @@
     <li>ルーム対戦で入力した合言葉。接続先のホスト名とポートを自分で書き換えた場合は、その接続情報</li>
   </ul>
   <p>通信を暗号化するかどうかは、アプリ内のサーバー設定に従います。TLS を使う設定のときだけ HTTPS / WSS になります。アプリに同梱している初期値は、開発用のローカル接続で、暗号化しません。公開用のサーバーでは TLS を使います。</p>
+  <p><strong>iOS 版では</strong>、接続先の設定がこの端末自身（127.0.0.1）のままで、公開サーバーには接続していません。そのため、iOS 版ではオンライン対戦・ランキングは利用できません。</p>
 
   <h2>3. 広告（Google AdMob）</h2>
-  <p>本アプリは Google AdMob で、画面下のバナー、対戦後のインタースティシャル、見てコインをもらうリワード広告を出します。広告を出すあいだ、AdMob の SDK が次の情報を Google に送ることがあります。</p>
+  <p><strong>Android 版では</strong>、本アプリは Google AdMob で、画面下のバナー、対戦後のインタースティシャル、見てコインをもらうリワード広告を出します。広告を出すあいだ、AdMob の SDK が次の情報を Google に送ることがあります。</p>
   <ul>
     <li>広告 ID</li>
     <li>端末の種類、OS、言語、IP アドレス、広告の表示と操作</li>
   </ul>
   <p>欧州経済領域など、同意が必要な地域では、広告の前に Google の同意画面（UMP）を出します。同意できないとき、または同意が不要と判定されたとき以外は、広告を初期化しません。</p>
   <p>「広告削除」を買うと、バナーとインタースティシャルは止まります。リワード広告は、自分で「見る」を押したときだけ残ります。アプリ自身は広告 ID の値をセーブデータに書きません。</p>
+  <p><strong>iOS 版では広告を表示しません。</strong></p>
 
   <h2>4. アプリ内課金（Google Play Billing）</h2>
   <p>コイン、広告削除、はじめてパック、見た目の一部、推しキャラの追加解放（1人ずつ、または全員セット）は、Google Play のアプリ内課金で買えます。最初の1人の推しは無料で選べます。推しの選択は、勝敗やレーティングには影響しません。カード番号などの支払い情報は、本アプリでは受け取りません。Google が決済します。</p>
   <p>本アプリが受け取るのは、商品 ID、購入トークン、購入の状態、署名の有無です。コインや権利の二重付与を防ぐため、購入トークンを端末内に残します。購入の承認または消費が済んでから、コインや権利を付与します。</p>
+  <p><strong>iOS 版ではアプリ内課金は利用できません。</strong></p>
 
   <h2>5. 第三者への提供</h2>
   <ul>
-    <li>Google AdMob … 広告の配信と測定</li>
-    <li>Google Play … アプリ内課金の決済と購入の確認</li>
-    <li>Nakama サーバー（開発者 5LOTH が運用する接続先） … オンライン対戦、ルーム、ランキング</li>
+    <li>Google AdMob（Android 版） … 広告の配信と測定</li>
+    <li>Google Play（Android 版） … アプリ内課金の決済と購入の確認</li>
+    <li>Nakama サーバー（開発者 5LOTH が運用する接続先。Android 版） … オンライン対戦、ルーム、ランキング</li>
   </ul>
   <p>上記以外の広告ネットワークや解析ツールは、本アプリに入れていません。位置情報、連絡先、写真、マイクの内容は集めません。</p>
 
@@ -81,16 +84,16 @@
   <p>本アプリはアカウントを作らせず、チャットもありません。年齢で機能を分けてはいません。保護者の方は、端末の購入制限と広告の設定をご確認ください。</p>
 
   <h2>8. 改定</h2>
-  <p>このポリシーを変えたときは、このページの最終改定日を更新します。2026年12月2日制定、2026年12月6日改定。</p>
+  <p>このポリシーを変えたときは、このページの最終改定日を更新します。2026年12月2日制定、2026年12月6日改定、2026年12月22日改定。</p>
   <p>問い合わせ: <a href="mailto:rat151330t@gmail.com">rat151330t@gmail.com</a>（開発者 5LOTH）</p>
 
   <section class="en" lang="en">
     <h2>English summary</h2>
-    <p>Daifugo Royale, published by 5LOTH, does not ask you to create an account and does not collect your email, phone number, or location.</p>
+    <p>Daifugo Royale (Android / iOS), published by 5LOTH, does not ask you to create an account and does not collect your email, phone number, or location.</p>
     <p>On the device, the app saves coins, rating, match stats, login streak, missions, cosmetics, the favorite characters you have unlocked and the one currently selected, settings, ad-removal status, and purchase tokens so a purchase is not granted twice. It also creates its own random id (starting with “dfg-”) and an automatic username (starting with “player”). These are not the Android advertising ID.</p>
-    <p>If you play online, that id, the automatic username, leaderboard scores, card plays, and a room passphrase are sent to the Nakama server operated by 5LOTH. There is no free-text chat. Transport encryption follows the server setting (TLS when enabled).</p>
-    <p>Google AdMob may receive the advertising ID and device information to show banners, interstitials, and optional rewarded ads. Buying ad removal turns off banners and interstitials. Rewarded ads stay opt-in. Google Play processes payments. The app stores the product id and purchase token, not your card number. The first favorite character is free; additional characters or an all-character pack can be unlocked with in-app purchases. Your selected favorite does not affect match results or rating.</p>
-    <p>To delete on-device data, clear the app’s storage or uninstall it. To delete the online username and scores, email <a href="mailto:rat151330t@gmail.com">rat151330t@gmail.com</a>. Effective date: 2 December 2026. Last updated: 6 December 2026.</p>
+    <p>On Android, if you play online, that id, the automatic username, leaderboard scores, card plays, and a room passphrase are sent to the Nakama server operated by 5LOTH. There is no free-text chat. Transport encryption follows the server setting (TLS when enabled). The iOS version does not connect to a public server, so online matches and leaderboards are not available on iOS.</p>
+    <p>On Android, Google AdMob may receive the advertising ID and device information to show banners, interstitials, and optional rewarded ads. Buying ad removal turns off banners and interstitials. Rewarded ads stay opt-in. The iOS version does not show ads. On Android, Google Play processes payments. The app stores the product id and purchase token, not your card number. In-app purchases are not available in the iOS version. The first favorite character is free; additional characters or an all-character pack can be unlocked with in-app purchases. Your selected favorite does not affect match results or rating.</p>
+    <p>To delete on-device data, clear the app’s storage or uninstall it. To delete the online username and scores, email <a href="mailto:rat151330t@gmail.com">rat151330t@gmail.com</a>. Effective date: 2 December 2026. Last updated: 22 December 2026.</p>
   </section>
 </main>
 </body>
